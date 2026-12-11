@@ -26,12 +26,14 @@ const policies = {
   },
   privacy: {
     title: "Privacy Policy",
-    updated: "21 June 2026",
+    updated: "11 December 2026",
     sections: [
       ["Information collected", "We collect contact, delivery, order, and payment-reference information needed to process purchases and provide support. Card, UPI, and banking credentials are handled by Razorpay and are not stored by this website."],
       ["How information is used", "Information is used to confirm payments, fulfil orders, arrange shipping, prevent fraud, respond to support requests, and meet legal or accounting requirements."],
       ["Service providers", "Necessary order information may be shared with payment, database, hosting, courier, and shipping-platform providers solely to operate the service."],
-      ["Contact", "You may contact us to request access, correction, or deletion of personal information, subject to records we must retain for legal or transaction purposes."],
+      ["NeuroPulseAI account deletion", "You may request deletion of your NeuroPulseAI account and associated personal data at https://www.debuggerssquad.com/neuropulseai-account-deletion. Verified requests are processed within 30 days after ownership verification."],
+      ["Data retention", "We may retain limited information only when required for legal, security, fraud-prevention, accounting, dispute-resolution, or regulatory obligations. If retention applies to a deletion request, we will disclose the retained data category, reason, and applicable retention period. Retained data is deleted when that obligation ends."],
+      ["Contact", "You may contact us to request access, correction, or deletion of personal information. Email debuggerssquad@gmail.com for privacy-related requests."],
     ],
   },
   terms: {

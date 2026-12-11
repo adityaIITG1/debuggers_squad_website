@@ -28,6 +28,7 @@ const footerGroups = [
       ["/policies/shipping", "Shipping"],
       ["/policies/refunds", "Returns & refunds"],
       ["/policies/privacy", "Privacy"],
+      ["/neuropulseai-account-deletion", "Account deletion"],
       ["/policies/terms", "Terms"],
     ],
   },

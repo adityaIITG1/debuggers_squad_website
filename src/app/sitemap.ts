@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ["/demo", "monthly", 0.7],
     ["/media-kit", "monthly", 0.7],
     ["/contact", "monthly", 0.6],
+    ["/neuropulseai-account-deletion", "yearly", 0.6],
     ["/policies/shipping", "yearly", 0.4],
     ["/policies/refunds", "yearly", 0.4],
     ["/policies/privacy", "yearly", 0.4],
